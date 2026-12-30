@@ -1,22 +1,32 @@
 # Jason Suárez
 
-Full-stack developer. TypeScript (React, Next.js, React Native, Convex) and Symfony. Based near Paris.
+**AI Engineer and full-stack developer.** I build LLM agents into real apps and check their answers on concrete cases. Based near Paris.
 
-**Now**
+## What I ship
 
-- Full-stack developer at C'CIN Chartres, a local telecom operator: internal dashboard in Symfony (hexagonal architecture, Doctrine, PHPUnit) and React, PostgreSQL, Docker Compose, GitLab CI/CD.
-- [Bandaa](https://apps.apple.com/us/app/bandaa-event-photo-missions/id6798290227), a mobile app for event photo missions, on the App Store and the [Play Store](https://play.google.com/store/apps/details?id=com.swarecito.bandaa) since September 2026. Expo, expo-router, Convex, R2, RevenueCat. First line to both stores in seven weeks.
-- Tech content on [TikTok](https://www.tiktok.com/@swarecito) and [YouTube](https://youtube.com/@swarecito) as @swarecito.
+- **Presi** ([App Store](https://apps.apple.com/app/id6812432104), [Google Play](https://play.google.com/store/apps/details?id=com.swarecito.levels)): turns the videos you keep into cards to review. Connected to Claude through MCP.
+- **Be Viral AI** ([App Store](https://apps.apple.com/app/id6746679101)): a writing coach for TikTok creators, grounded in their own videos (RAG).
+- **Bandaa** ([App Store](https://apps.apple.com/app/id6798290227), [Google Play](https://play.google.com/store/apps/details?id=com.swarecito.bandaa)): one shared album for everyone's photos of an event.
 
-**Before**
+The code of these apps is private. Happy to walk you through it on a call.
 
-- Front-end developer at JustGains (fitness startup), sole front-end dev for a year on a React/TypeScript app.
-- Certified Spanish teacher from 2020 to February 2025, learned to code on the side from 2022.
+## What you can read here
 
-**How I work with AI**
+- [agent-loop](https://github.com/suarja/agent-loop): how I improve an agent: read its traces, sort its errors, turn each fix into a check.
+- [atelier-ia-public](https://github.com/suarja/atelier-ia-public): my research notes on agents and evals, in French.
+- [omni](https://github.com/suarja/omni): a macOS app to manage agent skills and plugins.
 
-- Cursor and Claude Code every day: explore a codebase, prototype, refactor, document, write tests.
-- Review and tests before merging generated code. Architecture decisions stay mine.
-- AI to compare approaches and move faster. To decide, I read the code and run it.
+## How I build an agent
 
-**Links**: [jason-suarez.com](https://www.jason-suarez.com) · [LinkedIn](https://www.linkedin.com/in/jason-suarez/)
+1. Start from the need, and write down what a good answer is.
+2. Start with one model call. Add a step only when tests show it is needed.
+3. Leave to code what must be right.
+4. Read the answers, sort the errors, replay the same cases after each change.
+
+I code with Claude Code and Codex. I decide the architecture, review and test.
+
+**Day job:** full-stack developer at C'CIN, a French telecom operator (Symfony, React, PostgreSQL, Docker).
+
+**Stack:** TypeScript, React, Next.js, React Native, Convex, Python, FastAPI, PHP, Symfony, PostgreSQL
+
+[jason-suarez.com](https://www.jason-suarez.com) · [LinkedIn](https://www.linkedin.com/in/jason-suarez/) · [YouTube](https://youtube.com/@swarecito) · [TikTok](https://www.tiktok.com/@swarecito)
